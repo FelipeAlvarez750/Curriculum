@@ -1,0 +1,26 @@
+import { ResumeHeader } from "@/components/resume-header"
+import { ProfileSection } from "@/components/profile-section"
+import { ExperienceSection } from "@/components/experience-section"
+import { SkillsSection } from "@/components/skills-section"
+import { ProjectsSection } from "@/components/projects-section"
+import { DarkModeToggle } from "@/components/dark-mode-toggle"
+
+export default function ResumePage() {
+  return (
+    <div className="min-h-screen bg-background">
+      <DarkModeToggle />
+      <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
+        <ResumeHeader />
+        <div className="mt-12 space-y-12">
+          <ProfileSection />
+          <ExperienceSection />
+          <SkillsSection />
+          <ProjectsSection />
+        </div>
+        <footer className="mt-16 border-t border-border pt-8 pb-8 text-center text-sm text-muted-foreground">
+          <p>© 2025 · Desarrollado con Next.js y React</p>
+        </footer>
+      </div>
+    </div>
+  )
+}
