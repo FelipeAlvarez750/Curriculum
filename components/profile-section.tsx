@@ -11,7 +11,8 @@ export function ProfileSection() {
           Desarrollador Frontend apasionado principalmente por crear interfaces de usuario modernas,con un diseño elegantes y totalmente responsive.
           Trabajo principalmente con JavaScript, React, Next.js, Bootstrap y CSS, con un enfoque en la experiencia de usuario,
           componentes reutilizables y código limpio. Comprometido con buenas practicas de desarrollo 
-          web y optimización de rendimiento para entregar productos y trabajos de alta calidad.
+          web y optimización de rendimiento para entregar productos y trabajos de alta calidad. Siempre dispuesto a trabajar con nuevas herramientas y
+           aprender sobre nuevas tecnologias.
         </p>
       </Card>
     </section>
