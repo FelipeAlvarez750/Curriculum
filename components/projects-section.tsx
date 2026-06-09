@@ -9,6 +9,7 @@ const projects = [
     description:
       "Cabe aclarar que no pude subir evidencias al currículum ni a GitHub, ya que son trabajos internos de la empresa y cuentan con confidencialidad. Estos han sido los proyectos más relevantes y retadores que he desarrollado, y representan mi principal experiencia real como desarrollador tras finalizar mi etapa práctica.",
   },
+
   {
     title:
       "Encuesta del servicio y experiencia general sobre la atención y productos cárnicos",

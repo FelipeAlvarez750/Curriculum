@@ -1,22 +1,24 @@
 import { Header } from "@/components/header"
 import { ContactLinks } from "@/components/contactLinks"
 import { ProfileSection } from "@/components/profile-section"
+import { FelipeDegrees } from "@/components/Felipe-degrees"
 import { ExperienceSection } from "@/components/experience-section"
 import { SkillsSection } from "@/components/skills-section"
 import { ProjectsSection } from "@/components/projects-section"
 import { DarkModeToggle } from "@/components/dark-mode-toggle"
 
+
 export default function ResumePage() {
   return (
     <div className="min-h-screen bg-background">
       <DarkModeToggle />
-
       <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
         <Header />
         <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
           <ContactLinks />
           <div className="mt-12 space-y-12">
             <ProfileSection />
+            <FelipeDegrees />
             <ExperienceSection />
             <SkillsSection />
             <ProjectsSection />
