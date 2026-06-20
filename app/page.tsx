@@ -5,8 +5,8 @@ import { FelipeDegrees } from "@/components/Felipe-degrees"
 import { ExperienceSection } from "@/components/experience-section"
 import { SkillsSection } from "@/components/skills-section"
 import { ProjectsSection } from "@/components/projects-section"
-import { DarkModeToggle } from "@/components/dark-mode-toggle"
-
+import { DarkModeToggle } from "@/components/dark-mode-toggle" 
+import { FelipeProjects } from "@/components/FelipeProjects"
 
 export default function ResumePage() {
   return (
@@ -20,6 +20,7 @@ export default function ResumePage() {
             <ProfileSection />
             <FelipeDegrees />
             <ExperienceSection />
+            <FelipeProjects />
             <SkillsSection />
             <ProjectsSection />
           </div>

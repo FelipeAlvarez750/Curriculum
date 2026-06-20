@@ -39,7 +39,7 @@ export function ProjectsSection() {
       style={{ animationDelay: "0.4s" }}
     >
       <h2 className="text-3xl font-bold tracking-tight text-foreground">
-        Proyectos Destacados
+        Proyectos En La Etapa Practica
       </h2>
 
       <div className="grid gap-6 sm:grid-cols-1 lg:grid-cols-2">
