@@ -5,21 +5,22 @@ import { Badge } from "@/components/ui/badge"
 
 const skillCategories = [
   {
-    title: "Lenguajes & Frameworks",
-    skills: ["JavaScript", "React", "Next.js", "HTML5", "CSS3", "Bootstrap"],
+    title: "Lenguajes & Tecnologías",
+    skills: ["JavaScript", "React", "Next.js", "TypeScript", "HTML5", "CSS3"],
   },
   {
-    title: "Herramientas & Tecnologías",
-    skills: ["Tailwind CSS", "Git & GitHub","Figma"],
+    title: "Herramientas & Frameworks",
+    skills: ["Tailwind CSS", "Git & GitHub","Bootstrap", "AOS", "Lucide Icons", "Swiper para animaciones"],
   },
   {
     title: "Especialización Frontend",
     skills: [
       "Diseño responsive",
       "UI/UX Implementacion",
+      "Interfaces insanas",
       "Optimization de rendimiento",
       "Accesibilidad web",
-      "Aplicaciones web progresivas",
+      "Aplicaciones web",
     ],
   },
   {

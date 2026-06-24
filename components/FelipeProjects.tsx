@@ -6,28 +6,34 @@ import { Card } from "@/components/ui/card"
 const projects = [
   {
     name: "CosmosView",
-    description: "Panel de control para la exploración espacial creado con React. Obtiene datos en tiempo real de tres API de la NASA: la Imagen Astronómica del Día, fotos del rover de Marte y asteroides cercanos a la Tierra.",
+    description: "Es un panel de control para la exploración espacial creado con React. Obtiene datos en tiempo real de tres API de la NASA: la Imagen Astronómica del Día, fotos del rover de Marte y asteroides cercanos a la Tierra.",
     images: [
-      "/projects/cosmo-img2.png", // screenshot página principal (APOD)
-      "/projects/cosmo-img1.png", // screenshot página Marte
-      "/projects/cosmo-img3.png", // screenshot página Asteroides
+      "/projects/cosmo-img2.png",
+      "/projects/cosmo-img1.png",
+      "/projects/cosmo-img3.png", 
     ],
     liveUrl: "https://cosmos-view-five.vercel.app",
     githubUrl: "https://github.com/FelipeAlvarez750/cosmos-view",
     stack: ["React", "Tailwind CSS", "NASA APIs"],
   },
+
+  {
+    name: "FELIXCINE",
+    description: "FELIXCINE es una landing page responsive para una plataforma ficticia de streaming. El proyecto esta pensado como pieza de portfolio frontend: combina una interfaz visual de cine, animaciones suaves, tarjetas dinamicas, carrusel de series, secciones promocionales y un sistema centralizado para administrar imagenes.",
+    images: [
+      "/projects/felix-img1.png",
+      "/projects/felix-img2.png",
+      "/projects/felix-img3.png",
+      "/projects/felix-img4.png",
+      "/projects/felix-img5.png",
+      "/projects/felix-img6.png",
+    ],
+    liveUrl: "https://felixcine.vercel.app/",
+    githubUrl: "https://github.com/FelipeAlvarez750/felixcine",
+    stack: ["HTML 5", "CSS", "JS", "AOS", "Swiper", "Lucide Icons"],
+  },
+
   // Próximo proyecto — descomenta y rellena cuando lo tengas listo
-  // {
-  //   name: "Cinetrack",
-  //   description: "...",
-  //   images: [
-  //     "/projects/cinetrack-1.png",
-  //     "/projects/cinetrack-2.png",
-  //   ],
-  //   liveUrl: "...",
-  //   githubUrl: "...",
-  //   stack: ["React", "TMDB API", "React Router"],
-  // },
 ]
 
 function Carousel({ images, name }: { images: string[]; name: string }) {
@@ -80,9 +86,8 @@ function Carousel({ images, name }: { images: string[]; name: string }) {
             <button
               key={i}
               onClick={() => setCurrent(i)}
-              className={`w-1.5 h-1.5 rounded-full transition-all ${
-                i === current ? "bg-white" : "bg-white/40"
-              }`}
+              className={`w-1.5 h-1.5 rounded-full transition-all ${i === current ? "bg-white" : "bg-white/40"
+                }`}
             />
           ))}
         </div>
