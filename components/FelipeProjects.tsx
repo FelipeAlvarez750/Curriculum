@@ -2,22 +2,10 @@
 
 import { useState } from "react"
 import { Card } from "@/components/ui/card"
+import { Description } from "@radix-ui/react-toast";
 
 const projects = [
-  {
-    name: "CosmosView",
-    description: "Es un panel de control para la exploración espacial creado con React. Obtiene datos en tiempo real de tres API de la NASA: la Imagen Astronómica del Día, fotos del rover de Marte y asteroides cercanos a la Tierra.",
-    images: [
-      "/projects/cosmo-img2.png",
-      "/projects/cosmo-img1.png",
-      "/projects/cosmo-img3.png", 
-    ],
-    liveUrl: "https://cosmos-view-five.vercel.app",
-    githubUrl: "https://github.com/FelipeAlvarez750/cosmos-view",
-    stack: ["React", "Tailwind CSS", "NASA APIs"],
-  },
-
-  {
+    {
     name: "FELIXCINE",
     description: "FELIXCINE es una landing page responsive para una plataforma ficticia de streaming. El proyecto esta pensado como pieza de portfolio frontend: combina una interfaz visual de cine, animaciones suaves, tarjetas dinamicas, carrusel de series, secciones promocionales y un sistema centralizado para administrar imagenes.",
     images: [
@@ -30,8 +18,35 @@ const projects = [
     ],
     liveUrl: "https://felixcine.vercel.app/",
     githubUrl: "https://github.com/FelipeAlvarez750/felixcine",
-    stack: ["HTML 5", "CSS", "JS", "AOS", "Swiper", "Lucide Icons"],
+    stack: ["HTML 5", "CSS", "JS", "Bootstrap", "AOS", "Swiper", "Lucide Icons"],
   },
+
+  {
+    name: "Drift",
+    description: "Es una aplicación de gestión de tareas estilo Kanban, construida con un stack full stack moderno. Permite a los usuarios organizar su trabajo en tableros con columnas personalizables, crear y editar tareas, marcarlas como completadas y cambiar entre tema claro y oscuro.",
+    images: [
+      "/projects/drift-img1.png",
+      "/projects/drift-img3.png",
+      "/projects/drift-img2.png",
+    ],
+    liveUrl: "https://drift-mu-lac.vercel.app",
+    githubUrl: "https://github.com/FelipeAlvarez750/drift",
+    stack: ["React 19 con TypeScript", "Tailwind CSS", "Sileo (notificaciones)", "Node.js con Express y TypeScript", "Prisma ORM v7", "SQL Server (Azure SQL)"],
+  },
+
+  {
+    name: "CosmosView",
+    description: "Es un panel de control para la exploración espacial creado con React. Obtiene datos en tiempo real de tres API de la NASA: la Imagen Astronómica del Día, fotos del rover de Marte y asteroides cercanos a la Tierra.",
+    images: [
+      "/projects/cosmo-img2.png",
+      "/projects/cosmo-img1.png",
+      "/projects/cosmo-img3.png",
+    ],
+    liveUrl: "https://cosmos-view-five.vercel.app",
+    githubUrl: "https://github.com/FelipeAlvarez750/cosmos-view",
+    stack: ["React", "Tailwind CSS", "NASA APIs"],
+  },
+
 
   // Próximo proyecto — descomenta y rellena cuando lo tengas listo
 ]
