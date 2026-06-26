@@ -15,7 +15,7 @@ const projects = [
     ],
     liveUrl: "https://drift-mu-lac.vercel.app",
     githubUrl: "https://github.com/FelipeAlvarez750/drift",
-    stack: ["React 19 con TypeScript", "Tailwind CSS", "Sileo (notificaciones)", "Node.js con Express y TypeScript", "Prisma ORM v7", "SQL Server (Azure SQL)"],
+    stack: ["React 19 con TypeScript", "Tailwind CSS", "Sileo (notificaciones)", "Node.js con Express y TypeScript", "Prisma ORM v7", "Azure SQL", "Azure App Services", "JWT", "Vercel"],
   },
 
   {

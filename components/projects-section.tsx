@@ -7,7 +7,7 @@ const projects = [
   {
     title: "Aclaración a tener en cuenta",
     description:
-      "Cabe aclarar que no pude subir evidencias al currículum ni a GitHub, ya que son trabajos internos de la empresa y cuentan con confidencialidad. Estos han sido los proyectos más relevantes y retadores que he desarrollado, y representan mi principal experiencia real como desarrollador tras finalizar mi etapa práctica.",
+      "Por motivos de confidencialidad, los proyectos descritos a continuación no pueden ser publicados ni compartidos en repositorios públicos.",
   },
 
   {
@@ -39,7 +39,7 @@ export function ProjectsSection() {
       style={{ animationDelay: "0.4s" }}
     >
       <h2 className="text-3xl font-bold tracking-tight text-foreground">
-        Proyectos En La Etapa Practica
+        Proyectos Desarrollados Durante Mi Experiencia Profesional
       </h2>
 
       <div className="grid gap-6 sm:grid-cols-1 lg:grid-cols-2">

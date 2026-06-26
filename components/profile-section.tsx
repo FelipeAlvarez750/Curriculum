@@ -8,7 +8,7 @@ export function ProfileSection() {
       <h2 className="text-3xl font-bold tracking-tight text-foreground">Perfil Profesional</h2>
       <Card className="p-6">
         <p className="text-base leading-relaxed text-card-foreground text-pretty">
-         Desarrollador Full Stack con experiencia en React, TypeScript, Node.js, Express, SQL Server y un poco de Azure. Experiencia construyendo aplicaciones web responsivas, APIs REST y soluciones empresariales para gestión de datos y procesos internos. Enfocado en la creación de interfaces modernas, componentes reutilizables, optimización de rendimiento y buenas prácticas de desarrollo. Capacidad para trabajar tanto en frontend como backend, integrando aplicaciones completas desplegadas en entornos de producción.
+         Desarrollador Full Stack con experiencia en React, TypeScript, Node.js, Express, SQL Server y Azure. Experiencia construyendo aplicaciones web responsivas, APIs REST y soluciones empresariales para gestión de datos y procesos internos. Enfocado en la creación de interfaces modernas, componentes reutilizables, optimización de rendimiento y buenas prácticas de desarrollo. Capacidad para trabajar tanto en frontend como backend, integrando aplicaciones completas desplegadas en entornos de producción.
         </p>
       </Card>
     </section>

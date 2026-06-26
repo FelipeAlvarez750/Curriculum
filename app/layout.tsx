@@ -8,7 +8,7 @@ const _inter = Inter({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Currículum - Desarrollador Frontend",
+  title: "Currículum - Desarrollador Full Stack",
   description: "Currículum web de Desarrollador Frontend especializado en interfaces modernas y responsive design",
   icons: {
     icon: [
