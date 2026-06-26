@@ -5,22 +5,22 @@ import { Badge } from "@/components/ui/badge"
 
 const experiences = [
   {
-    title: "Desarrolador Frontend Jr.",
+    title: "Desarrollador Frontend",
     company: "Antioqueña de porcinos - Porcicarnes",
     period: "Junio 2025 - Diciembre 2025",
     location: "Medellin, Colombia",
-description:
-  "Mi paso por esta empresa fue una experiencia muy gratificante, ya que en las tareas asignadas siempre obtuve buenos resultados, cumpliendo con los tiempos de entrega establecidos. Además, aporté ideas y propuestas que ayudaron a mejorar la forma en que se desarrollaban algunos módulos del sistema. Mi principal responsabilidad fue la creación de módulos para un sistema de gestión de pedidos para un restaurante, proyecto que la empresa se encontraba desarrollando en ese momento. Durante este proceso, contribuí al diseño visual del sistema, utilizando una paleta de colores coherente con las demás vistas y creando interfaces modernas, elegantes e intuitivas, buscando siempre que la experiencia del usuario fuera clara y agradable, y que todo se integrara de manera armoniosa con el resto del sistema.",
+    description:
+      "Participé en el desarrollo de módulos para un sistema de gestión de pedidos para restaurantes, colaborando en la implementación de nuevas funcionalidades y mejoras dentro de la plataforma. Mi responsabilidad principal fue desarrollar y mantener interfaces alineadas con los estándares visuales y la arquitectura existente del proyecto, garantizando consistencia en el diseño, experiencia de usuario y reutilización de componentes. Trabajé siguiendo buenas prácticas de desarrollo, patrones definidos por el equipo y una estructura de software orientada al mantenimiento y escalabilidad. Además, participé en la integración de información dinámica proveniente de bases de datos SQL Server para la gestión de productos, precios, colores, meseros y demás elementos del sistema.",
 
-achievements: [
-  "Rediseño visual de una plataforma web principalmente pensada para usarse en tablets, para hacerla más atractiva y fácil de usar",
-  "Creación de componentes reutilizables para mantener un diseño consistente mediante un frameWord de C# llamado Blazor",
-  "Mejora en el codigo, estilos y en la experiencia general del usuario",
- "Datos dinámicos del restaurante, incluyendo información de meseros, precios, colores y platos, todos gestionados y actualizados directamente desde la base de datos en SQL.",
-  "Diseño resposnive en todo tipo de dispositivos"
-],
+    achievements: [
+      "Desarrollo de módulos para un sistema de gestión de pedidos utilizado en un restaurante.",
+      "Creación y mantenimiento de interfaces responsivas para tablets, computadores, TVs y dispositivos móviles.",
+      "Implementación de componentes reutilizables utilizando C# y Blazor.",
+      "Mejora de la experiencia de usuario mediante optimización de estilos, navegación y diseño visual.",
+      "Colaboración con equipos de desarrollo siguiendo metodologías ágiles y buenas prácticas de programación."
+    ],
 
-tech: ["C#","Blazor", "Next.js", "CSS", "Bootstrap", "JavaScript", "SQL Server"]
+    tech: ["C#", "Blazor", "Next.js", "CSS", "Bootstrap", "JavaScript", "SQL Server"]
 
   },
 ]

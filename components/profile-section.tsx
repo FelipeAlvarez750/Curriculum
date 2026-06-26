@@ -8,11 +8,7 @@ export function ProfileSection() {
       <h2 className="text-3xl font-bold tracking-tight text-foreground">Perfil Profesional</h2>
       <Card className="p-6">
         <p className="text-base leading-relaxed text-card-foreground text-pretty">
-          Desarrollador Frontend apasionado principalmente por crear interfaces, webs y apps completas, entre otro tipo de proyectos con diseños elegantes, modernos y totalmente responsive.
-          Trabajo principalmente con JavaScript, React, Next.js, Bootstrap Tailwind y CSS puro, pero tambien he tenido la oportunidad de trabajar con diferentes lenguajes y tecnologias como lo son C#, .NET, Razor, Razor pages, TypeScript y algunas librerias de JS entre otras tecnologias, con un enfoque en la experiencia de usuario,
-          componentes reutilizables y código limpio. Comprometido con buenas practicas de desarrollo 
-          web y optimización de rendimiento para entregar productos y trabajos de alta calidad. Siempre dispuesto a trabajar con nuevas herramientas y
-          aprender sobre nuevas tecnologias.
+         Desarrollador Full Stack con experiencia en React, TypeScript, Node.js, Express, SQL Server y un poco de Azure. Experiencia construyendo aplicaciones web responsivas, APIs REST y soluciones empresariales para gestión de datos y procesos internos. Enfocado en la creación de interfaces modernas, componentes reutilizables, optimización de rendimiento y buenas prácticas de desarrollo. Capacidad para trabajar tanto en frontend como backend, integrando aplicaciones completas desplegadas en entornos de producción.
         </p>
       </Card>
     </section>

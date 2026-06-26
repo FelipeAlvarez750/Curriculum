@@ -5,22 +5,6 @@ import { Card } from "@/components/ui/card"
 import { Description } from "@radix-ui/react-toast";
 
 const projects = [
-    {
-    name: "FELIXCINE",
-    description: "FELIXCINE es una landing page responsive para una plataforma ficticia de streaming. El proyecto esta pensado como pieza de portfolio frontend: combina una interfaz visual de cine, animaciones suaves, tarjetas dinamicas, carrusel de series, secciones promocionales y un sistema centralizado para administrar imagenes.",
-    images: [
-      "/projects/felix-img1.png",
-      "/projects/felix-img2.png",
-      "/projects/felix-img3.png",
-      "/projects/felix-img4.png",
-      "/projects/felix-img5.png",
-      "/projects/felix-img6.png",
-    ],
-    liveUrl: "https://felixcine.vercel.app/",
-    githubUrl: "https://github.com/FelipeAlvarez750/felixcine",
-    stack: ["HTML 5", "CSS", "JS", "Bootstrap", "AOS", "Swiper", "Lucide Icons"],
-  },
-
   {
     name: "Drift",
     description: "Es una aplicación de gestión de tareas estilo Kanban, construida con un stack full stack moderno. Permite a los usuarios organizar su trabajo en tableros con columnas personalizables, crear y editar tareas, marcarlas como completadas y cambiar entre tema claro y oscuro.",
@@ -47,8 +31,22 @@ const projects = [
     stack: ["React", "Tailwind CSS", "NASA APIs"],
   },
 
-
-  // Próximo proyecto — descomenta y rellena cuando lo tengas listo
+   {
+    name: "FELIXCINE",
+    description: "FELIXCINE es una landing page responsive para una plataforma ficticia de streaming. El proyecto esta pensado como pieza de portfolio frontend: combina una interfaz visual de cine, animaciones suaves, tarjetas dinamicas, carrusel de series, secciones promocionales y un sistema centralizado para administrar imagenes.",
+    images: [
+      "/projects/felix-img1.png",
+      "/projects/felix-img2.png",
+      "/projects/felix-img3.png",
+      "/projects/felix-img4.png",
+      "/projects/felix-img5.png",
+      "/projects/felix-img6.png",
+    ],
+    liveUrl: "https://felixcine.vercel.app/",
+    githubUrl: "https://github.com/FelipeAlvarez750/felixcine",
+    stack: ["HTML 5", "CSS", "JS", "Bootstrap", "AOS", "Swiper", "Lucide Icons"],
+  },
+  // Próximo proyecto — rellenar cuando este listo
 ]
 
 function Carousel({ images, name }: { images: string[]; name: string }) {
