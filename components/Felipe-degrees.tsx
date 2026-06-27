@@ -20,16 +20,17 @@ export function FelipeDegrees() {
           >
             Bachillerato
           </a>
-
+        
           <a
             href="https://drive.google.com/file/d/1k4tXykO2RFPqG-VU82Uc8-IMZmpdbvtJ/view?usp=drive_link"
             target="_blank"
             rel="noopener noreferrer"
             className="block text-blue-500 hover:underline"
           >
-            Diploma Tecnólogo
+Tecnólogo en Análisis y Desarrollo de Software
           </a>
-
+        <p>SENA — Servicio Nacional de Aprendizaje</p>
+        <p>2023 - 2025</p>
         </div>
       </Card>
     </section>

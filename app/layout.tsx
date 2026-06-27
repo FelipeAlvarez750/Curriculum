@@ -9,7 +9,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
   title: "Currículum - Desarrollador Full Stack",
-  description: "Currículum web de Desarrollador Frontend especializado en interfaces modernas y responsive design",
+  description: "Desarrollador Full Stack con experiencia en React, TypeScript, Node.js, SQL Server y Azure, enfocado en la creación de aplicaciones web escalables y de alto rendimiento.",
   icons: {
     icon: [
       {
