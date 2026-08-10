@@ -15,7 +15,7 @@ const projects = [
       "Encuesta del servicio y experiencia general sobre la atención y productos cárnicos",
     description:
       "Se desarrolló un sistema para medir la satisfacción de los clientes, enfocado en la atención del personal y la calidad de los productos, obteniendo estadísticas reales y confiables.",
-    tech: ["Next.js", "Blazor", "JavaScript", "CSS", "SQL Server"],
+    tech: ["Next.js", "Blazor", "C#", "JavaScript", "CSS", "SQL Server"],
   },
   {
     title: "Dashboard Analítico",

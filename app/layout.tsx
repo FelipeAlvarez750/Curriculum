@@ -9,7 +9,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
   title: "Currículum - Desarrollador Full Stack Junior",
-  description: "Desarrollador Full Stack Junior con experiencia en React, TypeScript, Node.js, SQL Server y Azure, enfocado en la creación de aplicaciones web escalables y de alto rendimiento.",
+  description: "Desarrollador Full Stack Junior con experiencia en React, TypeScript, Node.js, SQL Server, .NET, C#, Blazor Pages y Azure, enfocado en la creación de aplicaciones web escalables y de alto rendimiento.",
   icons: {
     icon: [
       {

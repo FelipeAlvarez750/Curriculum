@@ -21,6 +21,9 @@ const skillCategories = [
     skills: [
       "Node.js",
       "Express.js",
+      ".NET",
+      "C#",
+      "Blazor Pages",  
       "APIs REST",
       "Autenticación JWT",
       "Prisma ORM",
