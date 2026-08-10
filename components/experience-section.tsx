@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge"
 
 const experiences = [
   {
-    title: "Desarrollador Frontend",
+    title: "Desarrollador Junior",
     company: "Antioqueña de porcinos - Porcicarnes",
     period: "Junio 2025 - Diciembre 2025",
     location: "Medellin, Colombia",

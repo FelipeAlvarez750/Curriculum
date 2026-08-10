@@ -10,7 +10,7 @@ export function Header() {
           Felipe Patiño Alvarez
         </h1>
         <p className="text-2xl font-medium text-muted-foreground">
-          Desarrollador Full Stack 
+          Desarrollador Full Stack Junior
         </p>
       </div>
       <div className="flex flex-wrap items-center gap-6 text-base text-muted-foreground">

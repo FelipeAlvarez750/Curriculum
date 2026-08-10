@@ -16,7 +16,7 @@ export function FelipeDegrees() {
             href="https://drive.google.com/file/d/1rlaqFuTElPQZZrW0LfTWXMROkGqpKo4Q/view?usp=drive_link"
             target="_blank"
             rel="noopener noreferrer"
-            className="block text-blue-500 hover:underline"
+            className="block text-blue-500 hover:underlines"
           >
             Bachillerato
           </a>

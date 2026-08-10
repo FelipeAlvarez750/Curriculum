@@ -7,7 +7,7 @@ import { Description } from "@radix-ui/react-toast";
 const projects = [
   {
     name: "Drift",
-    description: "Es una aplicación de gestión de tareas estilo Kanban, construida con un stack full stack moderno. Permite a los usuarios organizar su trabajo en tableros con columnas personalizables, crear y editar tareas, marcarlas como completadas y cambiar entre tema claro y oscuro.",
+    description: "Es una aplicación de gestión de tareas estilo Kanban, construida con un full stack moderno. Permite a los usuarios organizar su trabajo en tableros con columnas personalizables, crear y editar tareas, marcarlas como completadas y cambiar entre tema claro y oscuro.",
     images: [
       "/projects/drift-img1.png",
       "/projects/drift-img3.png",
