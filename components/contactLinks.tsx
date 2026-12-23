@@ -29,7 +29,7 @@ export function ContactLinks({ compact = false }: { compact?: boolean }) {
       <div className="relative">
         <div className="w-32 h-32 rounded-full overflow-hidden ring-4 ring-border shadow-xl">
           <Image
-            src="/projects/cv-imagen.png"
+            src="/projects/cv-imagen.webp"
             alt="Felipe Patiño"
             width={128}
             height={128}

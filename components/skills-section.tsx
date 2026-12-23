@@ -1,9 +1,17 @@
-"use client"
-
 import { Card } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 
 const skillCategories = [
+  {
+    title: "Inteligencia artificial aplicada",
+    skills: [
+      "Desarrollo asistido con IA",
+      "Diseño e iteración de prompts",
+      "Prototipado de interfaces con IA",
+      "Revisión y mejora de código",
+      "Integración de funciones de IA en productos digitales",
+    ],
+  },
   {
     title: "Frontend",
     skills: [
@@ -83,7 +91,7 @@ export function SkillsSection() {
       <h2 className="text-3xl font-bold tracking-tight text-foreground">Habilidades Técnicas</h2>
       <div className="grid gap-6 sm:grid-cols-2">
         {skillCategories.map((category, index) => (
-          <Card key={index} className="p-6 hover:border-accent transition-all duration-300">
+          <Card key={category.title} className="p-6 hover:border-accent transition-all duration-300">
             <h3 className="mb-4 text-lg font-semibold text-card-foreground">{category.title}</h3>
             <div className="flex flex-wrap gap-2">
               {category.skills.map((skill) => (

@@ -2,16 +2,29 @@
 
 import { useState } from "react"
 import { Card } from "@/components/ui/card"
-import { Description } from "@radix-ui/react-toast";
 
 const projects = [
+  {
+    name: "Sellio",
+    description: "Plataforma de comercio electrónico para que emprendedores creen y administren su tienda en línea desde un solo lugar. Reúne catálogo e inventario, ventas, pedidos, envíos y herramientas de personalización de tienda, incluida una opción de creación con IA. El panel facilita el seguimiento diario del negocio y la experiencia de compra.",
+    images: [
+      "/projects/sellio-store.webp",
+      "/projects/sellio-login.webp",
+      "/projects/sellio-dashboard.webp",
+      "/projects/sellio-editor.webp",
+      "/projects/sellio-products.webp",
+    ],
+    liveUrl: "",
+    githubUrl: "",
+    stack: ["E-commerce", "Panel administrativo", "Catálogo e inventario", "Gestión de ventas", "Personalización con IA"],
+  },
   {
     name: "Drift",
     description: "Es una aplicación de gestión de tareas estilo Kanban, construida con un full stack moderno. Permite a los usuarios organizar su trabajo en tableros con columnas personalizables, crear y editar tareas, marcarlas como completadas y cambiar entre tema claro y oscuro.",
     images: [
-      "/projects/drift-img1.png",
-      "/projects/drift-img3.png",
-      "/projects/drift-img2.png",
+      "/projects/drift-img1.webp",
+      "/projects/drift-img3.webp",
+      "/projects/drift-img2.webp",
     ],
     liveUrl: "https://drift-mu-lac.vercel.app",
     githubUrl: "https://github.com/FelipeAlvarez750/drift",
@@ -22,9 +35,9 @@ const projects = [
     name: "CosmosView",
     description: "Es un panel de control para la exploración espacial creado con React. Obtiene datos en tiempo real de tres API de la NASA: la Imagen Astronómica del Día, fotos del rover de Marte y asteroides cercanos a la Tierra.",
     images: [
-      "/projects/cosmo-img2.png",
-      "/projects/cosmo-img1.png",
-      "/projects/cosmo-img3.png",
+      "/projects/cosmo-img2.webp",
+      "/projects/cosmo-img1.webp",
+      "/projects/cosmo-img3.webp",
     ],
     liveUrl: "https://cosmos-view-five.vercel.app",
     githubUrl: "https://github.com/FelipeAlvarez750/cosmos-view",
@@ -35,12 +48,12 @@ const projects = [
     name: "FELIXCINE",
     description: "FELIXCINE es una landing page responsive para una plataforma ficticia de streaming. El proyecto esta pensado como pieza de portfolio frontend: combina una interfaz visual de cine, animaciones suaves, tarjetas dinamicas, carrusel de series, secciones promocionales y un sistema centralizado para administrar imagenes.",
     images: [
-      "/projects/felix-img1.png",
-      "/projects/felix-img2.png",
-      "/projects/felix-img3.png",
-      "/projects/felix-img4.png",
-      "/projects/felix-img5.png",
-      "/projects/felix-img6.png",
+      "/projects/felix-img1.webp",
+      "/projects/felix-img2.webp",
+      "/projects/felix-img3.webp",
+      "/projects/felix-img4.webp",
+      "/projects/felix-img5.webp",
+      "/projects/felix-img6.webp",
     ],
     liveUrl: "https://felixcine.vercel.app/",
     githubUrl: "https://github.com/FelipeAlvarez750/felixcine",
@@ -67,7 +80,9 @@ function Carousel({ images, name }: { images: string[]; name: string }) {
           <div key={i} className="min-w-full h-full">
             <img
               src={src}
-              alt={`${name} screenshot ${i + 1}`}
+              alt={`Captura ${i + 1} del proyecto ${name}`}
+              loading={i === 0 ? "eager" : "lazy"}
+              decoding="async"
               className="w-full h-full object-cover"
             />
           </div>
@@ -79,12 +94,14 @@ function Carousel({ images, name }: { images: string[]; name: string }) {
         <>
           <button
             onClick={prev}
+            aria-label={`Imagen anterior de ${name}`}
             className="absolute left-1 top-1/2 -translate-y-1/2 bg-black/50 text-white rounded-full w-6 h-6 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity text-xs hover:bg-black/80"
           >
             ‹
           </button>
           <button
             onClick={next}
+            aria-label={`Imagen siguiente de ${name}`}
             className="absolute right-1 top-1/2 -translate-y-1/2 bg-black/50 text-white rounded-full w-6 h-6 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity text-xs hover:bg-black/80"
           >
             ›
@@ -99,6 +116,7 @@ function Carousel({ images, name }: { images: string[]; name: string }) {
             <button
               key={i}
               onClick={() => setCurrent(i)}
+              aria-label={`Ver imagen ${i + 1} de ${name}`}
               className={`w-1.5 h-1.5 rounded-full transition-all ${i === current ? "bg-white" : "bg-white/40"
                 }`}
             />
@@ -114,7 +132,7 @@ export function FelipeProjects() {
   return (
     <section className="space-y-4">
       <h2 className="text-3xl font-bold tracking-tight text-foreground">
-        Proyectos Personales
+        Proyectos destacados
       </h2>
 
       <div className="space-y-4">
@@ -145,22 +163,23 @@ export function FelipeProjects() {
                 </div>
 
                 <div className="flex gap-4 pt-1">
-                  <a
+                  {project.liveUrl && <a
                     href={project.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm text-blue-500 hover:underline"
                   >
                     Ver proyecto
-                  </a>
-                  <a
+                  </a>}
+                  {project.githubUrl && <a
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm text-blue-500 hover:underline"
                   >
                     GitHub
-                  </a>
+                  </a>}
+                  {!project.liveUrl && !project.githubUrl && <span className="text-xs text-muted-foreground">Vista previa del proyecto</span>}
                 </div>
               </div>
 
